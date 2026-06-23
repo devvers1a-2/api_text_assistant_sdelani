@@ -1,0 +1,53 @@
+{
+    "info": {
+      "name": "AI Text Assistant API",
+      "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+      {
+        "name": "Health Check",
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:8000/health"
+        }
+      },
+      {
+        "name": "Analyze Text (Positive)",
+        "request": {
+          "method": "POST",
+          "header": [{"key": "Content-Type", "value": "application/json"}],
+          "body": {
+            "mode": "raw",
+            "raw": "{\"text\": \"I absolutely love this project!\"}"
+          },
+          "url": "http://localhost:8000/analyze"
+        }
+      },
+      {
+        "name": "Analyze Text (Negative)",
+        "request": {
+          "method": "POST",
+          "header": [{"key": "Content-Type", "value": "application/json"}],
+          "body": {
+            "mode": "raw",
+            "raw": "{\"text\": \"This is terrible and I hate it.\"}"
+          },
+          "url": "http://localhost:8000/analyze"
+        }
+      },
+      {
+        "name": "Get History",
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:8000/history"
+        }
+      },
+      {
+        "name": "Get History Item",
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:8000/history/1"
+        }
+      }
+    ]
+  }
